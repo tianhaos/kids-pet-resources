@@ -1,105 +1,104 @@
 {
   "schema": 1,
-  "versionName": "1.9.72",
-  "versionCode": 113,
-  "apkName": "kids_pet_learning_1.9.72_113.apk",
+  "versionName": "1.9.73",
+  "versionCode": 114,
+  "apkName": "kids_pet_learning_1.9.73_114.apk",
   "size": 105437238,
-  "sha256": "d29b5c87fa337c57c9405c53a6d376c55081c5ffd692dbf7a24438301a2a2a77",
+  "sha256": "129f1029733b4d9859c69b4d4505b091e049bebea0f2bc963a93b43717a1fc58",
   "partSize": 6291456,
   "parts": [
     {
-      "path": "apk/v1.9.72_113/part_000.bin",
+      "path": "apk/v1.9.73_114/part_000.bin",
       "size": 6291456,
-      "sha256": "829e9f15815188c2136329779e1751bbb211ca7703f269c7cde8651232b245a3"
+      "sha256": "b1a0f387cbb3160c624f3651ee4cc7076140791e1d85adc77db35fc102dd9660"
     },
     {
-      "path": "apk/v1.9.72_113/part_001.bin",
+      "path": "apk/v1.9.73_114/part_001.bin",
       "size": 6291456,
-      "sha256": "de8047f880d4bc93eacea01a6c388144c736bedf5bbc9bcac0589faaf2d4076f"
+      "sha256": "c9d2fce02d84e83091cc0c5bc5f809b75067773d145e6ab850d093b72d312313"
     },
     {
-      "path": "apk/v1.9.72_113/part_002.bin",
+      "path": "apk/v1.9.73_114/part_002.bin",
       "size": 6291456,
-      "sha256": "baa79823411ab775385281a95a695b1e5b56532365e0b0a976880830fd4e84b8"
+      "sha256": "821a9dafbd714e809b3b0bfd12af8332f035c6e0fce971120436b4d3a5b93c2f"
     },
     {
-      "path": "apk/v1.9.72_113/part_003.bin",
+      "path": "apk/v1.9.73_114/part_003.bin",
       "size": 6291456,
       "sha256": "e2ce849a9936b074d446e675504a4e08dc741f16881a62a8d4870227cae2bb27"
     },
     {
-      "path": "apk/v1.9.72_113/part_004.bin",
+      "path": "apk/v1.9.73_114/part_004.bin",
       "size": 6291456,
-      "sha256": "b53476ff5a7224d451e8b55dffebd295584f6a96f05566bddbee08e548adf966"
+      "sha256": "9be7e65be4cc51ce889425dd2b80e99cb1916d83233092631d34707125bab4db"
     },
     {
-      "path": "apk/v1.9.72_113/part_005.bin",
+      "path": "apk/v1.9.73_114/part_005.bin",
       "size": 6291456,
-      "sha256": "4c01739a36bf28b784610962de7f72bb41de132894b27dbb2538e04678339544"
+      "sha256": "f0b3161de0d0e15031b5c6987783de1a817ff06b2fcbf9811c69d3c382868667"
     },
     {
-      "path": "apk/v1.9.72_113/part_006.bin",
+      "path": "apk/v1.9.73_114/part_006.bin",
       "size": 6291456,
-      "sha256": "808d0234cba445bd2c3a31634085071a8067b2d453a0d2cf4f112c8f88d30a33"
+      "sha256": "ee7d1dabf75c57331a5d752c9303a9d9afec3ac33f314e5541e79810d2df73da"
     },
     {
-      "path": "apk/v1.9.72_113/part_007.bin",
+      "path": "apk/v1.9.73_114/part_007.bin",
       "size": 6291456,
-      "sha256": "c2eb6913c994387738916058c73b049cbe4af9b3b61dcba50b18fca4a1e3da7e"
+      "sha256": "591e9c684540e64e5c7bb7336eee2f61cc9e38136f78882399511f94e015e309"
     },
     {
-      "path": "apk/v1.9.72_113/part_008.bin",
+      "path": "apk/v1.9.73_114/part_008.bin",
       "size": 6291456,
-      "sha256": "60acdf7e0b216e1ab7cc311e2ab0f0c223e807100e4d3f9871549eb9a879017d"
+      "sha256": "d6248fb17ab048db979510bc4c31428c615a2c0bedd276f1801480ca6549b320"
     },
     {
-      "path": "apk/v1.9.72_113/part_009.bin",
+      "path": "apk/v1.9.73_114/part_009.bin",
       "size": 6291456,
-      "sha256": "130ad7482b26415e8f67d8d58377d625aae2a6d68320fe7083059766c3a5848a"
+      "sha256": "5f0daf6383022559dc2b040ea8a033365369440460b9a885c2a4565a500a8666"
     },
     {
-      "path": "apk/v1.9.72_113/part_010.bin",
+      "path": "apk/v1.9.73_114/part_010.bin",
       "size": 6291456,
       "sha256": "3cd2a9f1b0bb0a225c180099f926ef96dcf14ad5d65ccaf1f7659dc2767081b0"
     },
     {
-      "path": "apk/v1.9.72_113/part_011.bin",
+      "path": "apk/v1.9.73_114/part_011.bin",
       "size": 6291456,
       "sha256": "91ab05d6e3297f58a551f765c53b44c6ecca8d15d85b477346b3b51368fb2fc2"
     },
     {
-      "path": "apk/v1.9.72_113/part_012.bin",
+      "path": "apk/v1.9.73_114/part_012.bin",
       "size": 6291456,
       "sha256": "2117fc3b6c54c1ea2bc4ff4b54a46c425acbb54a44613429103fc92f992ea902"
     },
     {
-      "path": "apk/v1.9.72_113/part_013.bin",
+      "path": "apk/v1.9.73_114/part_013.bin",
       "size": 6291456,
       "sha256": "912b2718268ed44111ce7d601aa4d0210079429dcb55eddb9e8986670b0eeea1"
     },
     {
-      "path": "apk/v1.9.72_113/part_014.bin",
+      "path": "apk/v1.9.73_114/part_014.bin",
       "size": 6291456,
       "sha256": "438721bec03c622ddfecbd4f400854aed50c9769ec003eb8b68a5e1bb0a8ddc9"
     },
     {
-      "path": "apk/v1.9.72_113/part_015.bin",
+      "path": "apk/v1.9.73_114/part_015.bin",
       "size": 6291456,
       "sha256": "de9af069b17203ee7148d0051704786f4d08a161776af8199e3c830dd7b5a72a"
     },
     {
-      "path": "apk/v1.9.72_113/part_016.bin",
+      "path": "apk/v1.9.73_114/part_016.bin",
       "size": 4773942,
-      "sha256": "7e92146eb5cb66d4a2b4b7f959c074669717acb88946b7e28b2b89232afeeffa"
+      "sha256": "c8640fd20d73dfe33e62fbc7180358ec87a4972104e8dd95736a19bd648b38df"
     }
   ],
-  "updatedAt": "2026-12-01T11:39:13+08:00",
+  "updatedAt": "2026-12-01T12:40:34+08:00",
   "minVersionCode": 0,
   "force": false,
   "changelog": [
-    "新增：AI 问答支持自建模型——参数格式增加「OpenAI Completions（自建）」协议，vLLM/Ollama/FastChat 等本地模型填自己的地址和模型名即可用",
-    "新增：家长中心「用自己搭的模型」一键入口，自动切协议并填好本地地址示例，密钥可留空",
-    "优化：指纹解锁——没录指纹时点一下直接跳手机系统录入页，录完返回自动识别；不再显示一个点不动的开关",
-    "优化：家长验证改为指纹和 PIN 二选一——开了指纹自动弹指纹框，验证失败或取消就切到 PIN 输入；没设指纹直接输 PIN"
+    "优化：AI 问答设置「测试一下」改为显示真实错误原因——密钥无效、地址路径不对、网络超时、证书错误、模型名不对分别给出明确提示，成功时直接显示 AI 回答",
+    "优化：测试结果按成功绿 / 失败红区分，家长连接自建模型时一眼定位问题",
+    "说明：孩子用的「问一问」答题逻辑不变，连接失败仍自动回退离线知识库，不影响使用"
   ]
 }
