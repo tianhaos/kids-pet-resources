@@ -1,104 +1,107 @@
 {
   "schema": 1,
-  "versionName": "1.9.68",
-  "versionCode": 109,
-  "apkName": "kids_pet_learning_1.9.68_109.apk",
-  "size": 105220857,
-  "sha256": "636880a69b244a708f69e245c673191bee3134c07b40f6f995f609ccea4cc765",
+  "versionName": "1.9.71",
+  "versionCode": 112,
+  "apkName": "kids_pet_learning_1.9.71_112.apk",
+  "size": 105437094,
+  "sha256": "e4c7afa37baad7c48a8926186065c0d297a5598795cdf9bf7e4ce33b82662710",
   "partSize": 6291456,
   "parts": [
     {
-      "path": "apk/v1.9.68_109/part_000.bin",
+      "path": "apk/v1.9.71_112/part_000.bin",
       "size": 6291456,
-      "sha256": "051bc219fa9d8d7e2cee2a51af726003c766a3a5f955699a48d6df0c5d7b03a8"
+      "sha256": "dfe671ac930f2ed9b772e2746fa9ff815a508b33ac039ae14597fb7dd14653c1"
     },
     {
-      "path": "apk/v1.9.68_109/part_001.bin",
+      "path": "apk/v1.9.71_112/part_001.bin",
       "size": 6291456,
-      "sha256": "d4797ab68e89a288f56dbf317c0855a4b73d19e2f2dda9a6a376feb857d11779"
+      "sha256": "8368a56142892ee7138976c176c23279477d7c99dba6d07106ae02ea02ea0015"
     },
     {
-      "path": "apk/v1.9.68_109/part_002.bin",
+      "path": "apk/v1.9.71_112/part_002.bin",
       "size": 6291456,
-      "sha256": "05dfac3e808b2531434d339a674be5de449d5d4217fbba85c7ff8cd2e5194542"
+      "sha256": "ebdaa9f40be851a696627ec6224bab533b7c6dd867406371523ec2dab2469652"
     },
     {
-      "path": "apk/v1.9.68_109/part_003.bin",
+      "path": "apk/v1.9.71_112/part_003.bin",
       "size": 6291456,
-      "sha256": "6f75685f6bd1f3f94705a692d960caddf82d75d7268f79cb6f6bcfa26f0761e2"
+      "sha256": "e2ce849a9936b074d446e675504a4e08dc741f16881a62a8d4870227cae2bb27"
     },
     {
-      "path": "apk/v1.9.68_109/part_004.bin",
+      "path": "apk/v1.9.71_112/part_004.bin",
       "size": 6291456,
-      "sha256": "d0cfac7a6e7befa52d7c53dbb4cac3acf1578a917f0c870cb48a60b09f73c45c"
+      "sha256": "fb678511ac610717deecdb6641d8357a98f92e816bfe89e579f25f79b580a6b6"
     },
     {
-      "path": "apk/v1.9.68_109/part_005.bin",
+      "path": "apk/v1.9.71_112/part_005.bin",
       "size": 6291456,
-      "sha256": "f19858f0cc0d5d1cc9d93c056ff0d0df97df9059441204678131630ee06f02b7"
+      "sha256": "d50e7eee3058ee9d62ad5cafee6e31bedb61654edda07b2ffc95b7e702bd52fe"
     },
     {
-      "path": "apk/v1.9.68_109/part_006.bin",
+      "path": "apk/v1.9.71_112/part_006.bin",
       "size": 6291456,
-      "sha256": "77fce4deae7be5cfee953871d4bed3896c504377b3232a1dcd037340028ce90d"
+      "sha256": "cd52665ab5c3dafec952ab0c12c8cfbfb60abfd24f7f00308842360dbb43c783"
     },
     {
-      "path": "apk/v1.9.68_109/part_007.bin",
+      "path": "apk/v1.9.71_112/part_007.bin",
       "size": 6291456,
-      "sha256": "0f72a88c430cf47db3fe460b3c19eb115ce9b876cebfaa2b1012d5718cad6439"
+      "sha256": "a96e350990be72643a04c2aa63af233eb247ba3cdc94379ccaa16f84b2cb6182"
     },
     {
-      "path": "apk/v1.9.68_109/part_008.bin",
+      "path": "apk/v1.9.71_112/part_008.bin",
       "size": 6291456,
-      "sha256": "6350300573f6fa9bb5647436deb7e13c9926b6ff9f830b8f7bdd0e71bf11ab12"
+      "sha256": "df4c55b3fececb88d8504f9fb455bab9e7270465869edb1ac1ad408e34496b3c"
     },
     {
-      "path": "apk/v1.9.68_109/part_009.bin",
+      "path": "apk/v1.9.71_112/part_009.bin",
       "size": 6291456,
-      "sha256": "b9cb185b1390c75e5459a8976c19b1acd4db0bcd53f883a51639bbace9a39dc2"
+      "sha256": "e4eeb5ff3d2397582def79608cd6d81b5743aea6375a4c4ffab8f1fc75368251"
     },
     {
-      "path": "apk/v1.9.68_109/part_010.bin",
+      "path": "apk/v1.9.71_112/part_010.bin",
       "size": 6291456,
-      "sha256": "45fefbfd5f8eff8e4070a5282e5b86113571f7c7becff35d1bce08ca03b2d3b4"
+      "sha256": "3cd2a9f1b0bb0a225c180099f926ef96dcf14ad5d65ccaf1f7659dc2767081b0"
     },
     {
-      "path": "apk/v1.9.68_109/part_011.bin",
+      "path": "apk/v1.9.71_112/part_011.bin",
       "size": 6291456,
-      "sha256": "0993b43ef759068947da56abff9ab9a17cb7aa8a3fb6fe3d8c29a3810a80fc8f"
+      "sha256": "91ab05d6e3297f58a551f765c53b44c6ecca8d15d85b477346b3b51368fb2fc2"
     },
     {
-      "path": "apk/v1.9.68_109/part_012.bin",
+      "path": "apk/v1.9.71_112/part_012.bin",
       "size": 6291456,
-      "sha256": "ce203aaf3f23a7dfebb74c8b769b01fd10b0c5ff87a47c7adaddafc7e44b9692"
+      "sha256": "2117fc3b6c54c1ea2bc4ff4b54a46c425acbb54a44613429103fc92f992ea902"
     },
     {
-      "path": "apk/v1.9.68_109/part_013.bin",
+      "path": "apk/v1.9.71_112/part_013.bin",
       "size": 6291456,
-      "sha256": "75fd16501f87d19c896166441bd08989602e57f5b2f1d7bc6558e0eb4d9bbfdf"
+      "sha256": "912b2718268ed44111ce7d601aa4d0210079429dcb55eddb9e8986670b0eeea1"
     },
     {
-      "path": "apk/v1.9.68_109/part_014.bin",
+      "path": "apk/v1.9.71_112/part_014.bin",
       "size": 6291456,
-      "sha256": "767d72bc154bfa5b26652a72eb245ab71ea66c153fc93334dea24789349c8639"
+      "sha256": "438721bec03c622ddfecbd4f400854aed50c9769ec003eb8b68a5e1bb0a8ddc9"
     },
     {
-      "path": "apk/v1.9.68_109/part_015.bin",
+      "path": "apk/v1.9.71_112/part_015.bin",
       "size": 6291456,
-      "sha256": "114099822c93240bfd41e0f599b743b50c2f9c094a4337a37a9440289686ffe6"
+      "sha256": "de9af069b17203ee7148d0051704786f4d08a161776af8199e3c830dd7b5a72a"
     },
     {
-      "path": "apk/v1.9.68_109/part_016.bin",
-      "size": 4557561,
-      "sha256": "2daf9b2e1c86298e8f812e91a86f890bb9a98a45192a3a36a4be985c8747eeeb"
+      "path": "apk/v1.9.71_112/part_016.bin",
+      "size": 4773798,
+      "sha256": "f266b58676c76a9e07cc2f12c977e30e2ff2201dd772bc75ea7b512769fc5c5b"
     }
   ],
-  "updatedAt": "2026-11-30T18:03:00+08:00",
+  "updatedAt": "2026-12-01T10:49:52+08:00",
   "minVersionCode": 0,
   "force": false,
   "changelog": [
-    "控笔描摹样式点阵切换修复",
-    "内置简笔画按主题分组网格排版",
-    "版本v1.9.68"
+    "新增：读后「为什么」小问答——绘本/故事/视频看完轻轻提示，点一下进入 3 道选择题，自动朗读题目和选项",
+    "新增：AI 现场出题（配过模型时贴合具体内容）+ 34 道内置题库兜底，断网也能玩，答对发星星",
+    "修复：指纹解锁家长模式开关点不动，开关现在直接保存并提示确认",
+    "优化：看绘本、听故事、看视频等内容时屏幕保持常亮，退出后自动恢复系统息屏",
+    "新增：科技馆/兴趣园/阅读内容标注「已读」，并支持默认/最新/未读优先/已读优先排序",
+    "新增：AI 问答设置支持 MiniMax、硅基流动等 8 家服务商及多模型切换"
   ]
 }
