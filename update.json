@@ -1,104 +1,105 @@
 {
   "schema": 1,
-  "versionName": "1.9.75",
-  "versionCode": 116,
-  "apkName": "kids_pet_learning_1.9.75_116.apk",
-  "size": 105470246,
-  "sha256": "bb6c191eea59771a9eb88b9f077ee428354e3b311855a928ad98659fb11a7dfe",
+  "versionName": "1.9.76",
+  "versionCode": 117,
+  "apkName": "kids_pet_learning_1.9.76_117.apk",
+  "size": 105732538,
+  "sha256": "6e4bfe174490ac0815e45e8984228717b9c6e34a9ce1b2766eabc63c2334a2f6",
   "partSize": 6291456,
   "parts": [
     {
-      "path": "apk/v1.9.75_116/part_000.bin",
+      "path": "apk/v1.9.76_117/part_000.bin",
       "size": 6291456,
-      "sha256": "085279752e088ecc66d9ddc455de4cfbfa1c82f56ee4b1534b138dd80f002df1"
+      "sha256": "ea727ba0f644bd7d693d948e3e9a16696d0c5b42b0ecc2770b332f852d0ec559"
     },
     {
-      "path": "apk/v1.9.75_116/part_001.bin",
+      "path": "apk/v1.9.76_117/part_001.bin",
       "size": 6291456,
-      "sha256": "d122cec18a61693ce47e2a8359bc1075997293b4dc31ec38283de250728f02ed"
+      "sha256": "944619e2c6c0d0d3dda3c363e8ba20a61dde15cfba494d307fd7c73ce4ae29b3"
     },
     {
-      "path": "apk/v1.9.75_116/part_002.bin",
+      "path": "apk/v1.9.76_117/part_002.bin",
       "size": 6291456,
-      "sha256": "a9516f8367c43f17ab14e82c5c07e0581fe66e03f1bf8fd8f3ff2936d6b88821"
+      "sha256": "5322a542994a3049d94f5f24e07ceb54b8109f0d895f07c6008de531774ae5d2"
     },
     {
-      "path": "apk/v1.9.75_116/part_003.bin",
+      "path": "apk/v1.9.76_117/part_003.bin",
       "size": 6291456,
-      "sha256": "e2ce849a9936b074d446e675504a4e08dc741f16881a62a8d4870227cae2bb27"
+      "sha256": "aa41230015c3849dfd3ee33665629f39a1e1ef66ffcf224028cdc905489288a0"
     },
     {
-      "path": "apk/v1.9.75_116/part_004.bin",
+      "path": "apk/v1.9.76_117/part_004.bin",
       "size": 6291456,
-      "sha256": "4b8b67955971b46365df00169f8f226916e7ba2b662fa5b8162b08b2f82cc0a9"
+      "sha256": "f35f42857776b2f33c193489eb154ca2ead898a03badfe6f4188a9d9f11ad1bb"
     },
     {
-      "path": "apk/v1.9.75_116/part_005.bin",
+      "path": "apk/v1.9.76_117/part_005.bin",
       "size": 6291456,
-      "sha256": "71303ce119f080477c4380238d2a2747916759a40a5d4bccd27b9c0af0fba5cf"
+      "sha256": "bc2a1683bb9caff7ab3872c3adf5b526b3ce7f6d7fa163b9fba9cb3e38957342"
     },
     {
-      "path": "apk/v1.9.75_116/part_006.bin",
+      "path": "apk/v1.9.76_117/part_006.bin",
       "size": 6291456,
-      "sha256": "fe13592b0df998a32af90bc05b024d8e4d1da575c5aacf5c3d198e1253c1e940"
+      "sha256": "133e1450c3891a9f9a8341804064d729a615a7d7d77217c9b25e6c2cfb6f5990"
     },
     {
-      "path": "apk/v1.9.75_116/part_007.bin",
+      "path": "apk/v1.9.76_117/part_007.bin",
       "size": 6291456,
-      "sha256": "5e767e12d98082254e1a5aae8257381c218add6b1b2761dfa3982bd4a4a73653"
+      "sha256": "ac632baf73f68c5f151e8ce67e55ed77143110b8a7095fdfd7387bdf7aed179c"
     },
     {
-      "path": "apk/v1.9.75_116/part_008.bin",
+      "path": "apk/v1.9.76_117/part_008.bin",
       "size": 6291456,
-      "sha256": "7c205f27a5cc581542a39764c40c55a0001878848c5afb09c22d563ccac417f0"
+      "sha256": "a13721474c0daa06c7957a526e2fe4d7d5a49d243ca5c36952f4deaacc96eb5f"
     },
     {
-      "path": "apk/v1.9.75_116/part_009.bin",
+      "path": "apk/v1.9.76_117/part_009.bin",
       "size": 6291456,
-      "sha256": "4da81cc55d9d54383964e69536b53c9ab5985c6c401fcc0f9d35cd7719cc7da0"
+      "sha256": "28369224a501f86c12fb7e3b9207eb96ed29c0829d831ac67e4a3ef18ac1dad2"
     },
     {
-      "path": "apk/v1.9.75_116/part_010.bin",
+      "path": "apk/v1.9.76_117/part_010.bin",
       "size": 6291456,
-      "sha256": "f36e2ac119870ba85bb720cbc32911d5868d15c39402e162778f65be43e78f10"
+      "sha256": "e26597d83312ce016027101c21a211d38b41a09d27a51a053e4e016c794ab60d"
     },
     {
-      "path": "apk/v1.9.75_116/part_011.bin",
+      "path": "apk/v1.9.76_117/part_011.bin",
       "size": 6291456,
-      "sha256": "e807e8ee56cf24faab1b79a19bc18d2bd1fc22670e3946a0e76f1fcd2a7fae07"
+      "sha256": "bc352e86ac567bb962ee59d42e40aeda2043726e81fb15a5405c31dca9750041"
     },
     {
-      "path": "apk/v1.9.75_116/part_012.bin",
+      "path": "apk/v1.9.76_117/part_012.bin",
       "size": 6291456,
-      "sha256": "dcf512fc56bdb780189ef579b30614dfe485bdb6faeaead2a013bf957f1f9c63"
+      "sha256": "a2dead5b942766e6900af8414c2e69847b223cc1f50c18dca7618029e04c1757"
     },
     {
-      "path": "apk/v1.9.75_116/part_013.bin",
+      "path": "apk/v1.9.76_117/part_013.bin",
       "size": 6291456,
-      "sha256": "b3eada222b4a06c95ed20549a502f93891befcc0de519740858856707e3e2212"
+      "sha256": "968bff4682f00dd8822606799376f33f664dbbe83cec69e0f9c4a2a84c8ff960"
     },
     {
-      "path": "apk/v1.9.75_116/part_014.bin",
+      "path": "apk/v1.9.76_117/part_014.bin",
       "size": 6291456,
-      "sha256": "8bfa7c6e9bd30aca7cb50ac98d2be13674b3ebe77053ac78b4dbab025e371064"
+      "sha256": "71f12a13413c30bdcf24e8b26465df24d0a0453377d8aa4403b1dc06586faf5e"
     },
     {
-      "path": "apk/v1.9.75_116/part_015.bin",
+      "path": "apk/v1.9.76_117/part_015.bin",
       "size": 6291456,
-      "sha256": "46ae0d3b6376202fdb060a16034dbd540554a2b3cedde2ae06798d376a6bcc14"
+      "sha256": "4267c1da5dad7abb81d363faf05e84f227da7ad8038129e587740cf7c9fafefb"
     },
     {
-      "path": "apk/v1.9.75_116/part_016.bin",
-      "size": 4806950,
-      "sha256": "95cb7ecb30699b5903b0959e97a5426bbddbeb51f33933b81eaa192ad3bd8183"
+      "path": "apk/v1.9.76_117/part_016.bin",
+      "size": 5069242,
+      "sha256": "b38ae5a333c63acb3a51430ba0df47444e291a5fc81b5c14b1d5e2ffbe9487cf"
     }
   ],
-  "updatedAt": "2026-12-01T16:28:16+08:00",
+  "updatedAt": "2026-12-02T18:13:29+08:00",
   "minVersionCode": 0,
   "force": false,
   "changelog": [
-    "修复：取消读后强制答题，看完绘本/故事/视频改为温柔提示，点「考考我」才进答题，随时可退出",
-    "修复：答题卡最后一题点「看看结果」没反应的问题，答完能正常看到成绩和奖励",
-    "修复：家长中心「录入指纹」改为先弹引导——讲清要先设锁屏密码，并给出华为/小米/OPPO/vivo/三星的路径和跳转按钮"
+    "新增：问一问「画一画」——孩子说出想法或点小卡片，AI 就把想象画成一幅画（需在 AI 设置里配好图片模型）",
+    "新增：生成的画可直接点图片打印——一步到位铺满一张 A4，也能保存作品、存 PDF、再画一张",
+    "新增：打印中心增加「我的画打印」入口，已保存的作品随时翻出来打印",
+    "说明：文生图需联网、按张计费；孩子表达用语音或预设词卡，不识字也能自己创作"
   ]
 }
