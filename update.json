@@ -1,109 +1,107 @@
 {
   "schema": 1,
-  "versionName": "1.9.81",
-  "versionCode": 122,
-  "apkName": "kids_pet_learning_1.9.81_122.apk",
-  "size": 106824543,
-  "sha256": "a5193d09f03504f71a38b5c29a4860e3adbda3dee527de28038d3d63e00a84f2",
+  "versionName": "1.9.83",
+  "versionCode": 124,
+  "apkName": "kids_pet_learning_1.9.83_124.apk",
+  "size": 106864255,
+  "sha256": "9c65cb579684cac024c03fb06b6bf536a5f9fa0d4cc970cbe7129a24bacaf1dd",
   "partSize": 6291456,
   "parts": [
     {
-      "path": "apk/v1.9.81_122/part_000.bin",
+      "path": "apk/v1.9.83_124/part_000.bin",
       "size": 6291456,
-      "sha256": "a726c5d735180c5f824b6fc6361360d3a58b3cd14b5a9e384ca75d88338ebbaa"
+      "sha256": "58776949e6017169c587e85746c98c7c8ddd9b20b8ca31a28f3a0f48853211af"
     },
     {
-      "path": "apk/v1.9.81_122/part_001.bin",
+      "path": "apk/v1.9.83_124/part_001.bin",
       "size": 6291456,
-      "sha256": "bf224b74e44313edcd135c549f3b78c61e52d8f5ceff0fed519204b67112b382"
+      "sha256": "9b0ecca87ee9f485c054f374d7f129cd978335ab68cbe7d1b8bf12d298db32cc"
     },
     {
-      "path": "apk/v1.9.81_122/part_002.bin",
+      "path": "apk/v1.9.83_124/part_002.bin",
       "size": 6291456,
-      "sha256": "e9804e3ac354091663d99ef8a1e7f9936acc23fda5a871f17dd8fcf00084c4dc"
+      "sha256": "d660eb0fcc83361519098d7e2e476d5aa0dcbd23ae3cf8d0c6854f58af167e5a"
     },
     {
-      "path": "apk/v1.9.81_122/part_003.bin",
+      "path": "apk/v1.9.83_124/part_003.bin",
       "size": 6291456,
       "sha256": "d2fc5b1508a2a9c190633b0cfc5387a72ada4ee3fdf49ab4f9a0f878ed893a95"
     },
     {
-      "path": "apk/v1.9.81_122/part_004.bin",
+      "path": "apk/v1.9.83_124/part_004.bin",
       "size": 6291456,
-      "sha256": "603a5da0cbce2ed0a2d36274463a26e5406ba5041e29a9940a5450d30bffeeb8"
+      "sha256": "e425b7601b4e60d3c10322ad5c6bdb59421f36ce5e83e78f12ea7ea765c495a6"
     },
     {
-      "path": "apk/v1.9.81_122/part_005.bin",
+      "path": "apk/v1.9.83_124/part_005.bin",
       "size": 6291456,
-      "sha256": "0af28b72d0e0e68afe25fd2f3d90fc82ab2b9ef4dd8965b034208b5ffc926f7c"
+      "sha256": "c69600c319714b5bba8d48ea5ed30f2c6748f047617294e91ff69acdafda86a7"
     },
     {
-      "path": "apk/v1.9.81_122/part_006.bin",
+      "path": "apk/v1.9.83_124/part_006.bin",
       "size": 6291456,
-      "sha256": "664082c847c7067b9d4ea85b291fd3b909a49225bd137af8136c896c0e07bbf0"
+      "sha256": "7e12ff2dfdafd57e562f1514bc741502fa960f331238fb31cb88a012dd554a62"
     },
     {
-      "path": "apk/v1.9.81_122/part_007.bin",
+      "path": "apk/v1.9.83_124/part_007.bin",
       "size": 6291456,
-      "sha256": "e0c7374e4eeaba750f8d37cdd7ac6df4715683cac93f1922a47a82aa40920d2c"
+      "sha256": "0dad85ed3a0f5b1140817b22b2a06bb8a3046b67a8bd3d5e2d62c88d8440d685"
     },
     {
-      "path": "apk/v1.9.81_122/part_008.bin",
+      "path": "apk/v1.9.83_124/part_008.bin",
       "size": 6291456,
-      "sha256": "f53db7b62041712c70b5e1e88d5c2a57db7c51ed19c31ef61944fb57c076abdb"
+      "sha256": "7c3b072b37766be69669013c52bfce8ad7546bcbd45a1c3fa574d9c989ff518b"
     },
     {
-      "path": "apk/v1.9.81_122/part_009.bin",
+      "path": "apk/v1.9.83_124/part_009.bin",
       "size": 6291456,
-      "sha256": "2f62f87b11dd015ca4a7d4d72d516b663ec3197f7a3944c36d41335192c7bf6c"
+      "sha256": "adb92490512129984f6713a9da7b96e73ee8e674b18c52d78d14be3ec5a878d2"
     },
     {
-      "path": "apk/v1.9.81_122/part_010.bin",
+      "path": "apk/v1.9.83_124/part_010.bin",
       "size": 6291456,
-      "sha256": "7ae0b209054e8118bbaa64c8dcd6764a1f5c7d11b3fd2d9f85c6c43b5dc102d1"
+      "sha256": "64ad7095c7ed96a453522cc0c581e616c50e2f9dd36e43becf7281fae5c81882"
     },
     {
-      "path": "apk/v1.9.81_122/part_011.bin",
+      "path": "apk/v1.9.83_124/part_011.bin",
       "size": 6291456,
-      "sha256": "a46157dbb52b04b73fd8b0dfeb5b54d6be3fdab5aa6bba94cf2e5aff4e8cdfea"
+      "sha256": "5b2c0ccb9edfd99f289ba63ade0ef75df06786f5e63926d45db519d136acee1d"
     },
     {
-      "path": "apk/v1.9.81_122/part_012.bin",
+      "path": "apk/v1.9.83_124/part_012.bin",
       "size": 6291456,
-      "sha256": "8da6b02d45b5c3894e603d7ea437d1ee34f21b54ee45ba49780a0521d4e1afe0"
+      "sha256": "9388c9a1a58174ac60858a96b409547272db63a273115194e5763fd4f37d1404"
     },
     {
-      "path": "apk/v1.9.81_122/part_013.bin",
+      "path": "apk/v1.9.83_124/part_013.bin",
       "size": 6291456,
-      "sha256": "64aae480636e53eef7708a52c2877f9bf90b90cbe4527b313831ccb031893ac2"
+      "sha256": "8d90ffc95738760737110312183699a374ada4ce98e7ce4477cf740eb9a5f1f2"
     },
     {
-      "path": "apk/v1.9.81_122/part_014.bin",
+      "path": "apk/v1.9.83_124/part_014.bin",
       "size": 6291456,
-      "sha256": "f267c5abb9ff469aca7cd315724ec7232fca676ee2060808da794b945361177f"
+      "sha256": "0198b4721b00cac5b8cefcb8663dc3e2cca887530f0b17644780b3eb81410005"
     },
     {
-      "path": "apk/v1.9.81_122/part_015.bin",
+      "path": "apk/v1.9.83_124/part_015.bin",
       "size": 6291456,
-      "sha256": "560b6b6bcc4a26e2c7646220a31eebfc9f69d0a859f3320941174f921ab08e73"
+      "sha256": "cff4430d1c486a17b0861b6014b89c70465fc0f09e959bf82353accc6f66fc84"
     },
     {
-      "path": "apk/v1.9.81_122/part_016.bin",
-      "size": 6161247,
-      "sha256": "7b4d61f326bc05f71382af5ee93551431058e677e280091b2894b2a20895b517"
+      "path": "apk/v1.9.83_124/part_016.bin",
+      "size": 6200959,
+      "sha256": "edd829cb21fb7dc32e2807713b6a701ef8a81b206505dc3939736dac134b8b01"
     }
   ],
-  "updatedAt": "2026-12-03T18:25:04+08:00",
+  "updatedAt": "2026-12-03T21:34:54+08:00",
   "minVersionCode": 0,
   "force": false,
   "changelog": [
-    "AI内容安全本地兜底，家长可加自定义词",
-    "全局护眼提醒覆盖绘本视频聊天所有页面",
-    "间隔重复复习第1/3/7/15天再见",
-    "首页今日学习路径认字到喂宠物四步",
-    "档案导出导入与多孩切换换手机不丢进度",
-    "学习报告今晚10分钟可执行处方",
-    "识字里程碑汉字树100/300/500",
-    "片源失效提示与每日时长PIN硬锁"
+    "新增：优质动画扩展至 67 部，新增低龄纪录片、英文电影、国风动画、欢乐动画、2024精选、央视纪录片六个分类，可在页内切换筛选",
+    "新增：内容热更新支持按分类覆盖，家长可只更新「优质动画」等选中的分类，不影响其它内容和学习进度",
+    "新增：内容包白名单从 21 扩到 30 个文件，字源故事、笔画、英语单词、识字/数学主表、为什么问答、绘本等分组可随内容更新",
+    "新增：资源同步分类从 7 类补到 16 类，可单独下载全部配音、绘本全本、封面图片、音效、数据配置、笔画数据、识字部落、视频",
+    "优化：优质动画分组名改为从内容包读取，以后新增分类不用再装新安装包",
+    "说明：部分 2024 精选和情绪较重的片子标记为家长陪同；优质动画默认 B 站无广告源，支持横屏播放，需联网观看"
   ]
 }
