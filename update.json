@@ -1,105 +1,106 @@
 {
   "schema": 1,
-  "versionName": "1.9.76",
-  "versionCode": 117,
-  "apkName": "kids_pet_learning_1.9.76_117.apk",
-  "size": 105732538,
-  "sha256": "6e4bfe174490ac0815e45e8984228717b9c6e34a9ce1b2766eabc63c2334a2f6",
+  "versionName": "1.9.77",
+  "versionCode": 118,
+  "apkName": "kids_pet_learning_1.9.77_118.apk",
+  "size": 106659603,
+  "sha256": "375ed36025077253ef1d6c52b3004bea8e3f303b2f90aebe0a6674b91453a4b2",
   "partSize": 6291456,
   "parts": [
     {
-      "path": "apk/v1.9.76_117/part_000.bin",
+      "path": "apk/v1.9.77_118/part_000.bin",
       "size": 6291456,
-      "sha256": "ea727ba0f644bd7d693d948e3e9a16696d0c5b42b0ecc2770b332f852d0ec559"
+      "sha256": "7bceb3294ca5df456d6eb4a50e330fd2f36eed123ec0436e60dcf4befacb5879"
     },
     {
-      "path": "apk/v1.9.76_117/part_001.bin",
+      "path": "apk/v1.9.77_118/part_001.bin",
       "size": 6291456,
-      "sha256": "944619e2c6c0d0d3dda3c363e8ba20a61dde15cfba494d307fd7c73ce4ae29b3"
+      "sha256": "0f146f646e546f5294359758d38643cd314f22bf4b22d8122ea4d3d9db849498"
     },
     {
-      "path": "apk/v1.9.76_117/part_002.bin",
+      "path": "apk/v1.9.77_118/part_002.bin",
       "size": 6291456,
-      "sha256": "5322a542994a3049d94f5f24e07ceb54b8109f0d895f07c6008de531774ae5d2"
+      "sha256": "4443da636eccf8e3884777d9f92e4cf2c9c806330b7374dfcf41e1846a8412e2"
     },
     {
-      "path": "apk/v1.9.76_117/part_003.bin",
+      "path": "apk/v1.9.77_118/part_003.bin",
       "size": 6291456,
       "sha256": "aa41230015c3849dfd3ee33665629f39a1e1ef66ffcf224028cdc905489288a0"
     },
     {
-      "path": "apk/v1.9.76_117/part_004.bin",
+      "path": "apk/v1.9.77_118/part_004.bin",
       "size": 6291456,
-      "sha256": "f35f42857776b2f33c193489eb154ca2ead898a03badfe6f4188a9d9f11ad1bb"
+      "sha256": "296400098d33391d3743dbefa6aad540118744cc14a2bfd3455c9fda85fbce47"
     },
     {
-      "path": "apk/v1.9.76_117/part_005.bin",
+      "path": "apk/v1.9.77_118/part_005.bin",
       "size": 6291456,
-      "sha256": "bc2a1683bb9caff7ab3872c3adf5b526b3ce7f6d7fa163b9fba9cb3e38957342"
+      "sha256": "ef229765e41c07bb907becd3ad0bc3f575b924effddc41f2eaed706b9681ec6f"
     },
     {
-      "path": "apk/v1.9.76_117/part_006.bin",
+      "path": "apk/v1.9.77_118/part_006.bin",
       "size": 6291456,
-      "sha256": "133e1450c3891a9f9a8341804064d729a615a7d7d77217c9b25e6c2cfb6f5990"
+      "sha256": "954f861d623d11f342a62339e49d50da8df18c456206693e88a7693a41f11442"
     },
     {
-      "path": "apk/v1.9.76_117/part_007.bin",
+      "path": "apk/v1.9.77_118/part_007.bin",
       "size": 6291456,
-      "sha256": "ac632baf73f68c5f151e8ce67e55ed77143110b8a7095fdfd7387bdf7aed179c"
+      "sha256": "6e1ae67d6d61519e3982e73eb57d76cea751dbe0dc0e9a9ed4233caf4260f595"
     },
     {
-      "path": "apk/v1.9.76_117/part_008.bin",
+      "path": "apk/v1.9.77_118/part_008.bin",
       "size": 6291456,
-      "sha256": "a13721474c0daa06c7957a526e2fe4d7d5a49d243ca5c36952f4deaacc96eb5f"
+      "sha256": "55f4c105c6141a9a83289ba31b7408fdc5045949198827b439cdd913e645f483"
     },
     {
-      "path": "apk/v1.9.76_117/part_009.bin",
+      "path": "apk/v1.9.77_118/part_009.bin",
       "size": 6291456,
-      "sha256": "28369224a501f86c12fb7e3b9207eb96ed29c0829d831ac67e4a3ef18ac1dad2"
+      "sha256": "0dc06c8361d20966f79d935b4c636499b6443f8cd395cbb49ae9226cf3aeb464"
     },
     {
-      "path": "apk/v1.9.76_117/part_010.bin",
+      "path": "apk/v1.9.77_118/part_010.bin",
       "size": 6291456,
-      "sha256": "e26597d83312ce016027101c21a211d38b41a09d27a51a053e4e016c794ab60d"
+      "sha256": "38beb1f612ee12faf0e6f170528c00574281c6f1bbc60ab105e089a311a9baef"
     },
     {
-      "path": "apk/v1.9.76_117/part_011.bin",
+      "path": "apk/v1.9.77_118/part_011.bin",
       "size": 6291456,
-      "sha256": "bc352e86ac567bb962ee59d42e40aeda2043726e81fb15a5405c31dca9750041"
+      "sha256": "d935f80deda703c82dbf6f767d981a27026e98503fb5645b3a2a5f17fdd5dd06"
     },
     {
-      "path": "apk/v1.9.76_117/part_012.bin",
+      "path": "apk/v1.9.77_118/part_012.bin",
       "size": 6291456,
-      "sha256": "a2dead5b942766e6900af8414c2e69847b223cc1f50c18dca7618029e04c1757"
+      "sha256": "4b15c69cec599c0bcc1e845733b654344ec9c151b03760bdcbf763481c1af3ca"
     },
     {
-      "path": "apk/v1.9.76_117/part_013.bin",
+      "path": "apk/v1.9.77_118/part_013.bin",
       "size": 6291456,
-      "sha256": "968bff4682f00dd8822606799376f33f664dbbe83cec69e0f9c4a2a84c8ff960"
+      "sha256": "0e06c7b3272492e8b0994443bd7f3fc74f9ede378663643cc6a44c85970c00cb"
     },
     {
-      "path": "apk/v1.9.76_117/part_014.bin",
+      "path": "apk/v1.9.77_118/part_014.bin",
       "size": 6291456,
-      "sha256": "71f12a13413c30bdcf24e8b26465df24d0a0453377d8aa4403b1dc06586faf5e"
+      "sha256": "61877c09fee671f67501adae9f33a7df920d4589d082d040a867d97d9144d386"
     },
     {
-      "path": "apk/v1.9.76_117/part_015.bin",
+      "path": "apk/v1.9.77_118/part_015.bin",
       "size": 6291456,
-      "sha256": "4267c1da5dad7abb81d363faf05e84f227da7ad8038129e587740cf7c9fafefb"
+      "sha256": "7a326c4444cd0f8333527e31fdd84052aae206cda8d5df45f6652e7004f2f923"
     },
     {
-      "path": "apk/v1.9.76_117/part_016.bin",
-      "size": 5069242,
-      "sha256": "b38ae5a333c63acb3a51430ba0df47444e291a5fc81b5c14b1d5e2ffbe9487cf"
+      "path": "apk/v1.9.77_118/part_016.bin",
+      "size": 5996307,
+      "sha256": "39d1dd40e50f7871cd99c687c7851f0eab20b710a214c26b53d8cd2698d445cb"
     }
   ],
-  "updatedAt": "2026-12-02T18:13:29+08:00",
+  "updatedAt": "2026-12-03T10:59:06+08:00",
   "minVersionCode": 0,
   "force": false,
   "changelog": [
-    "新增：问一问「画一画」——孩子说出想法或点小卡片，AI 就把想象画成一幅画（需在 AI 设置里配好图片模型）",
-    "新增：生成的画可直接点图片打印——一步到位铺满一张 A4，也能保存作品、存 PDF、再画一张",
-    "新增：打印中心增加「我的画打印」入口，已保存的作品随时翻出来打印",
-    "说明：文生图需联网、按张计费；孩子表达用语音或预设词卡，不识字也能自己创作"
+    "新增：首页小橘猫换成精美 3D 玩具猫，带待机/走路/吃东西/睡觉等 12 段动画，喂食时会有响应动作",
+    "新增：小橘猫舞台右下角有「3D / 经典」切换钮，可在新 3D 猫和原来的经典造型之间随时对比切换",
+    "新增：兴趣园增加「优质动画」分区，《鹬》《洞穴》《月神》等 9 部经典儿童短片，有封面、简介和适龄提示",
+    "说明：3D 造型目前只对小橘猫生效，其它宠物保持原样；优质动画用腾讯官方播放器在线播放，需联网、不下载视频",
+    "说明：《尽管我们手中空无一物》讲生死思念，建议家长陪同观看"
   ]
 }
