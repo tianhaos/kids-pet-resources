@@ -1,1 +1,6 @@
-{"version": "2026.11.26.02", "manifestSha256": "cfca7b5cfa613a855c0fe82c0c4775ab155b8eef7c3d16f673058b004ef0249d", "updatedAt": "2026-11-25T09:31:07", "note": "轻量探测：App 先拉本文件比版本，只有版本变了才拉完整 manifest"}
+{
+  "version": "2026.12.05.01",
+  "manifestSha256": "368dea72dcc85b668f9b8c5e769efd51fb6db17d01e6b7c12185700f22ee99c3",
+  "updatedAt": "2026-12-05T17:29:40+08:00",
+  "note": "新增图解文言文图片 279 张"
+}
