@@ -1,110 +1,111 @@
 {
   "schema": 1,
-  "versionName": "1.9.87",
-  "versionCode": 128,
-  "apkName": "kids_pet_learning_1.9.87_128.apk",
-  "size": 107225377,
-  "sha256": "61c95531a9dc934cfa351f99b8f48644d36b6ddea5f6902bd86b75b3e7476c59",
+  "versionName": "1.9.89",
+  "versionCode": 130,
+  "apkName": "kids_pet_learning_1.9.89_130.apk",
+  "size": 107230689,
+  "sha256": "d2a117e613faf0f61760cff06e165e6e0208520af91cbb2000381c9e9d44c45d",
   "partSize": 6291456,
   "parts": [
     {
-      "path": "apk/v1.9.87_128/part_000.bin",
+      "path": "apk/v1.9.89_130/part_000.bin",
       "size": 6291456,
-      "sha256": "25ad612fbc7575ab529e6909fb85a1ac720e19eb1484d0868f676687753c0bce"
+      "sha256": "4579c8f25d94bd0c8610d2655d9e9210441145a0c85e7b6636066bc2d273d076"
     },
     {
-      "path": "apk/v1.9.87_128/part_001.bin",
+      "path": "apk/v1.9.89_130/part_001.bin",
       "size": 6291456,
-      "sha256": "a494bdfbb862ab8de8e2a9abd94e250e5f54fea99f7308ddeed1f9f04f1b0a74"
+      "sha256": "bd1da6da24da320fed0801939048c4939949014efe30fa792aa1cdd0f3808010"
     },
     {
-      "path": "apk/v1.9.87_128/part_002.bin",
+      "path": "apk/v1.9.89_130/part_002.bin",
       "size": 6291456,
-      "sha256": "75573e719112952e18ff0f12c8a18bcc64bfe47be5134167821ed96735ed59e1"
+      "sha256": "20bcbd4cf14a90e3038529404b29dc0d040488e5488422b29987fa5d913cc1d0"
     },
     {
-      "path": "apk/v1.9.87_128/part_003.bin",
+      "path": "apk/v1.9.89_130/part_003.bin",
       "size": 6291456,
       "sha256": "bf03f2ea3f8be7876a35cef6c217119bb9b438ace5bad8cdf2669fdb2c0c551c"
     },
     {
-      "path": "apk/v1.9.87_128/part_004.bin",
+      "path": "apk/v1.9.89_130/part_004.bin",
       "size": 6291456,
-      "sha256": "8a978dc5f2734e363b55233fdfbd82958d0234dc435484f099a5f6dcff9eb1d9"
+      "sha256": "a794ae5ab423af41facce3399196e70a4960c751d2f735f224c276d2c23d098f"
     },
     {
-      "path": "apk/v1.9.87_128/part_005.bin",
+      "path": "apk/v1.9.89_130/part_005.bin",
       "size": 6291456,
-      "sha256": "c8c1be8ac4f0c82169153374e39f261f0dd1e41aef5f7b167d533d8d5e7070d6"
+      "sha256": "3974e31c4395e984f51baeadb4724eeed3c5fbcb0fa51c466ed36566176d23dd"
     },
     {
-      "path": "apk/v1.9.87_128/part_006.bin",
+      "path": "apk/v1.9.89_130/part_006.bin",
       "size": 6291456,
-      "sha256": "7f55e9365bb84bf3777a91102d339d22fb8fefa89a2e7c3e8af807d49ed7c746"
+      "sha256": "71ff3d89519fc14ca2f39c1f858ccf0260227bf9a6a0df13d7122235741ff9a0"
     },
     {
-      "path": "apk/v1.9.87_128/part_007.bin",
+      "path": "apk/v1.9.89_130/part_007.bin",
       "size": 6291456,
-      "sha256": "6a041e118ff0ddbfc440b1a91d9301708b34dadbbcf6d4e0433219d3d25679a3"
+      "sha256": "ddb93ee15e4374d2adab5e51fdde380e7e662bfce3ac955a8d07f1a9fd289a4e"
     },
     {
-      "path": "apk/v1.9.87_128/part_008.bin",
+      "path": "apk/v1.9.89_130/part_008.bin",
       "size": 6291456,
-      "sha256": "0a2dd6ca744a9bf855416944b4bff0f254fc29e085b3e0fab76d219dc7711f7e"
+      "sha256": "5e762e68e61e6ab13ef7a78f11d701633f5b3ace9b30c2c5272cb2c2cdba07e7"
     },
     {
-      "path": "apk/v1.9.87_128/part_009.bin",
+      "path": "apk/v1.9.89_130/part_009.bin",
       "size": 6291456,
-      "sha256": "9fe450d24da05fd086905ad7b09fe31263c506a0f2a54d7d63b8b4a7f95277da"
+      "sha256": "bb7e3a426dda4a61a261de6a298e1867d64576ef99f881f2dc659706811a793f"
     },
     {
-      "path": "apk/v1.9.87_128/part_010.bin",
+      "path": "apk/v1.9.89_130/part_010.bin",
       "size": 6291456,
-      "sha256": "27664e67855d1be86028d68b100008d5c908cb48ec2e9b2e7b8c943049df7d06"
+      "sha256": "cd893052a066bfdef43767f5174c0a279280feeae4767a14c8ec45c085bff887"
     },
     {
-      "path": "apk/v1.9.87_128/part_011.bin",
+      "path": "apk/v1.9.89_130/part_011.bin",
       "size": 6291456,
       "sha256": "c9642430276f0815887802d2e7004be6ec06e9354647b00a3ce619ba9cb358e0"
     },
     {
-      "path": "apk/v1.9.87_128/part_012.bin",
+      "path": "apk/v1.9.89_130/part_012.bin",
       "size": 6291456,
       "sha256": "d6137f5c023174a19bf3d60265ef16a2b3f845e8d8823456a7bf4ca56f2e90d6"
     },
     {
-      "path": "apk/v1.9.87_128/part_013.bin",
+      "path": "apk/v1.9.89_130/part_013.bin",
       "size": 6291456,
-      "sha256": "5ae44bfbb9229a19b256b0fd03b4eb1572426c5e9da5b7abbf2ebef749bdc723"
+      "sha256": "c595c5babab19d9bf92fc21bac8efebdfc4a4f74c16e1441b58eb5a79ad39b35"
     },
     {
-      "path": "apk/v1.9.87_128/part_014.bin",
+      "path": "apk/v1.9.89_130/part_014.bin",
       "size": 6291456,
-      "sha256": "30d8f814619ec7d629ed4b7432fddcfac23d5d84ebe46204dfe2714bc4d8af7a"
+      "sha256": "4bf03670f2de01e6f0510033c4f72fe71328bf5fbed1e49bd5a0873021dc2628"
     },
     {
-      "path": "apk/v1.9.87_128/part_015.bin",
+      "path": "apk/v1.9.89_130/part_015.bin",
       "size": 6291456,
-      "sha256": "064aa99edbedb0e1938713c5c19babc5438879f56c03505358aaa1d5d65b6f38"
+      "sha256": "194ead48f672fe0a36d1ded0abe297235f1389775f6910611b1f790fee23d4d3"
     },
     {
-      "path": "apk/v1.9.87_128/part_016.bin",
+      "path": "apk/v1.9.89_130/part_016.bin",
       "size": 6291456,
-      "sha256": "556145b0732d19bc7db8f5380bc3421565c92a0893316ae4866a16a383f69fbc"
+      "sha256": "7279bb387ad6715b66fade592276b2c6eacba49c43cc988f305aa42ddb326722"
     },
     {
-      "path": "apk/v1.9.87_128/part_017.bin",
-      "size": 270625,
-      "sha256": "a2420ef277a6fe3d794c4d0fe14d225144bace93da86a1cc79b2a1bc9e479f84"
+      "path": "apk/v1.9.89_130/part_017.bin",
+      "size": 275937,
+      "sha256": "328aa2bc7d2876cb6d90f1fcb567f40312538bdf7ba6395f6d1368dac12196bd"
     }
   ],
-  "updatedAt": "2026-12-05T19:04:16+08:00",
+  "updatedAt": "2026-12-07T18:47:46+08:00",
   "minVersionCode": 0,
   "force": false,
   "changelog": [
-    "新增：国学启蒙馆新增「图解文言文」入口，收录《阿房宫赋》《过秦论》《滕王阁序》《岳阳楼记》《登泰山记》《劝学》6 篇逐句图解",
-    "新增：图解阅读器支持左右滑页、双指放大、进度显示；6 篇共 273 张图，可离线看",
-    "新增：资源同步新增「图解文言文图片」分类，可单独下载或全部覆盖；图片不占安装包体积，按需下载",
-    "说明：图解与释义版权归原作者，仅作家庭学习使用；内容包已扩展至 31 个文件，清单可热更新"
+    "修复：兴趣园「看一看」打开「天宫二号」不再错播成「小蝌蚪找妈妈」，已清空 172 条串号视频地址，改走图文详情",
+    "优化：优质动画看完不再弹出答题，看完即返回",
+    "新增：优质动画按清单扩充至 56 部，覆盖 B站/Apple TV+/央视频/安妮奖官网/图书馆DVD 多来源",
+    "新增：分集动画支持选集播放，长片提供 10 分钟分段休息提醒，可按集切换",
+    "说明：内容包随包热更新，动画分组与地址清单可直接云端生效"
   ]
 }
