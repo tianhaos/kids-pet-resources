@@ -1,110 +1,110 @@
 {
   "schema": 1,
-  "versionName": "1.9.94",
-  "versionCode": 135,
-  "apkName": "kids_pet_learning_1.9.94_135.apk",
-  "size": 112468317,
-  "sha256": "77c89d012a1412ff721b2c32d246e6763ea399e35654ffd620a5de7922c6e520",
+  "versionName": "1.9.95",
+  "versionCode": 136,
+  "apkName": "kids_pet_learning_1.9.95_136.apk",
+  "size": 112861853,
+  "sha256": "a9a2cbb7e268bbfffa42af8d78b1da8104d947af12a0f09dbb0a55d10280a2b4",
   "partSize": 6291456,
   "parts": [
     {
-      "path": "apk/v1.9.94_135/part_000.bin",
+      "path": "apk/v1.9.95_136/part_000.bin",
       "size": 6291456,
-      "sha256": "8c380887f768d2c3b12aa822dd0173a95c55e939cb261d5946af52e0ce7e983f"
+      "sha256": "b4fc757f591ab265c889df7d70bba5c88f92eee4eb5b530e029b546898fd9dc8"
     },
     {
-      "path": "apk/v1.9.94_135/part_001.bin",
+      "path": "apk/v1.9.95_136/part_001.bin",
       "size": 6291456,
-      "sha256": "1f445263ceb33599ad0c2663799c323fee77fadcf15a6ea091450e9a152cd56f"
+      "sha256": "0d80ab160e8c109b0d2c49bcbabde78ef997a52a8ff72eb56ec67d5a47e52c76"
     },
     {
-      "path": "apk/v1.9.94_135/part_002.bin",
+      "path": "apk/v1.9.95_136/part_002.bin",
       "size": 6291456,
-      "sha256": "0b71515bee8a98bd931022f79ea529aded6843713170f5bd4e352f53226284a7"
+      "sha256": "ed0ab89007c90cc9108fbdb6ab3f2b76f40ef0f4cee17681410d01b14c212502"
     },
     {
-      "path": "apk/v1.9.94_135/part_003.bin",
+      "path": "apk/v1.9.95_136/part_003.bin",
       "size": 6291456,
-      "sha256": "45c5e0d790eac594fb09d0016073c40a535190c9783284d05d42bf11eee0474e"
+      "sha256": "3db5997036dac449e5ac0fe0735ad1f052831af9aeb9ab4affb1d695462590bb"
     },
     {
-      "path": "apk/v1.9.94_135/part_004.bin",
+      "path": "apk/v1.9.95_136/part_004.bin",
       "size": 6291456,
-      "sha256": "7739e1e653b9edf14ec5dcdc36d62ccd7802b023741b87ae539e0615436d1ac9"
+      "sha256": "845ab919c3ade644bcbb70631c65a59e8fed14008c97e9e16c60efb13437c13c"
     },
     {
-      "path": "apk/v1.9.94_135/part_005.bin",
+      "path": "apk/v1.9.95_136/part_005.bin",
       "size": 6291456,
-      "sha256": "7102051dd878a6c47eae4cb2ffa43829da8e7afda58b8e5c583af50fa62c8ac2"
+      "sha256": "0e51a62402abaf38b2383eda3090b495670e5e2f2dcff4350a4c622720d84241"
     },
     {
-      "path": "apk/v1.9.94_135/part_006.bin",
+      "path": "apk/v1.9.95_136/part_006.bin",
       "size": 6291456,
-      "sha256": "ab89732dc3bf32833d8b798e4da7a617b47e6709627152ff27d5047972e0a956"
+      "sha256": "135853eea0d84657f3e3dccf8b88ba06efde7cb9b7663eecc26e7de727465a14"
     },
     {
-      "path": "apk/v1.9.94_135/part_007.bin",
+      "path": "apk/v1.9.95_136/part_007.bin",
       "size": 6291456,
-      "sha256": "71bdb3dcb664647d7d3060c8bcbddb497c362d2f85cbaedc6b162a7379e000d1"
+      "sha256": "72c9585eb82e72268ab1f289468a98909625c2fa6519263f12f19337dd535b7a"
     },
     {
-      "path": "apk/v1.9.94_135/part_008.bin",
+      "path": "apk/v1.9.95_136/part_008.bin",
       "size": 6291456,
-      "sha256": "7ae63c3ed67a4063f78d5c2268967c292d4a5bfbb71fdf30ea05d885f24d522b"
+      "sha256": "65d713eba4d6a51327d4902461437f7a0cb59edc541f1a2ee6f8d3b35b7e20f5"
     },
     {
-      "path": "apk/v1.9.94_135/part_009.bin",
+      "path": "apk/v1.9.95_136/part_009.bin",
       "size": 6291456,
-      "sha256": "e0363183389cd0c0d99b90677fc58d4c30ad3672d6ebf9bbf72ce0e919457f7d"
+      "sha256": "d1552d1a18263ec921274bcd394e333eb95998cf8d81b7f9bfc4c196e4600b3a"
     },
     {
-      "path": "apk/v1.9.94_135/part_010.bin",
+      "path": "apk/v1.9.95_136/part_010.bin",
       "size": 6291456,
-      "sha256": "272b9d6177d5e1f2d94a82b82c4a421e675a8d277e47c8b93fc1ffabbfd6d1ac"
+      "sha256": "5ed3a86786649a52ac8f5811924b0575807381d27502b000fc68b8ddc77f89d4"
     },
     {
-      "path": "apk/v1.9.94_135/part_011.bin",
+      "path": "apk/v1.9.95_136/part_011.bin",
       "size": 6291456,
-      "sha256": "2096a0d19b7fdef273ce699f7290353e25c8d0c96e00529ede1ac70c2958d164"
+      "sha256": "48a359ef729524ef05dd1407cf2ca0572632ff1096b4dd62a151412250547888"
     },
     {
-      "path": "apk/v1.9.94_135/part_012.bin",
+      "path": "apk/v1.9.95_136/part_012.bin",
       "size": 6291456,
-      "sha256": "191728b5e8aac9a76a7e10ba2cd167c1f68009a2d725fd49ced95a1bde83e320"
+      "sha256": "32b3709629b17e9eae792d013f6e919d24e373eb0cee2ee15ad1b50d5f064d09"
     },
     {
-      "path": "apk/v1.9.94_135/part_013.bin",
+      "path": "apk/v1.9.95_136/part_013.bin",
       "size": 6291456,
-      "sha256": "33cc5a6878dc3cb7fca500411aacf6ea217d54203e98de66714a786d4d417ea9"
+      "sha256": "97ecd394e7fdeff56b61eeafdec5588675cf3f91302c0eed1617b49a782a3d38"
     },
     {
-      "path": "apk/v1.9.94_135/part_014.bin",
+      "path": "apk/v1.9.95_136/part_014.bin",
       "size": 6291456,
-      "sha256": "d46e81555d5c2ba423c38565c4eb175e25e826876055ed8a88bcf5cc0a1b9845"
+      "sha256": "952e6749da4dc54efd50eebe3fc74a494a1e1a6942e2841f19ab58f687b1c96f"
     },
     {
-      "path": "apk/v1.9.94_135/part_015.bin",
+      "path": "apk/v1.9.95_136/part_015.bin",
       "size": 6291456,
-      "sha256": "625ab04e74bd6c33c3e7ffcefb51f6b096b33560fcf82e88043f61559aefc415"
+      "sha256": "cc1f31d92499fa79aed410225b8b289511a4a327b6d134148dd136dfa7e26346"
     },
     {
-      "path": "apk/v1.9.94_135/part_016.bin",
+      "path": "apk/v1.9.95_136/part_016.bin",
       "size": 6291456,
-      "sha256": "e5111a6fb8986c8e10ebb2062b655a8940a952e301baa12cc0aedba67a9c9b4f"
+      "sha256": "25903e95873d1ca6318c42df57a02c6a7bc3b2e1089a4f7bcbbbb5856ebf066b"
     },
     {
-      "path": "apk/v1.9.94_135/part_017.bin",
-      "size": 5513565,
-      "sha256": "e874f02ae74c5fa08a2a23ac2c3ab36df879dad26bb96d8eb7d9cecb24c690c7"
+      "path": "apk/v1.9.95_136/part_017.bin",
+      "size": 5907101,
+      "sha256": "09111a9fab1f70f045be50179267e5633877967f623d73581a598f7017930cf0"
     }
   ],
-  "updatedAt": "2026-12-08T20:39:42+08:00",
+  "updatedAt": "2026-12-09T10:53:43+08:00",
   "minVersionCode": 0,
   "force": false,
   "changelog": [
-    "优化：优质动画不再跳转 B站/腾讯第三方软件，改为 App 内直接播放，全程不跳出",
-    "优化：动画播放器改用 B站视频直链，加载更稳，不再出现黑屏；保留选集/完整版，新增高清切换",
-    "优化：修复家长中心「导出档案码」失败（16MB 内容包缓存撑爆剪贴板），档案码现在只有几十 KB",
-    "说明：从 v1.9.92 / v1.9.93 升级到本版无需卸载，签名一致"
+    "新增：声音设置里可选「在线朗读」童声——童音/故事/方言共 14 种自然音色，家长可试听挑选；断网自动回退手机朗读",
+    "新增：优质动画长片支持分集观看，每 10 分钟一段，播放页下方选集，护眼休息更方便",
+    "新增：优质动画支持投屏，一键搜索同一 WiFi 下的电视/盒子，把动画投到大屏上播放",
+    "说明：从 v1.9.92 及之后版本升级到本版无需卸载，签名一致"
   ]
 }
