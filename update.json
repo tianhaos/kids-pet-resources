@@ -1,111 +1,110 @@
 {
   "schema": 1,
-  "versionName": "1.9.100",
-  "versionCode": 141,
-  "apkName": "kids_pet_learning_1.9.100_141.apk",
+  "versionName": "1.9.101",
+  "versionCode": 142,
+  "apkName": "kids_pet_learning_1.9.101_142.apk",
   "size": 112878253,
-  "sha256": "f3bb9eda858fd33f7c17ccb9ec00b3973ff96f7cb522a29d6f03cb59c9619a26",
+  "sha256": "71cba6f864653d277c53c68c7171555f5bfd5cea2bf7d839cebb6be1affe897e",
   "partSize": 6291456,
   "parts": [
     {
-      "path": "apk/v1.9.100_141/part_000.bin",
+      "path": "apk/v1.9.101_142/part_000.bin",
       "size": 6291456,
-      "sha256": "7cfd12ad07477665d30c5eece37ecc4a1e5f2345e919bd8bbd0cbe619062f4b6"
+      "sha256": "136fe509abd6e9af00cf41cf0bf51e51208e90d724a3c94b05bfa357f3d820fe"
     },
     {
-      "path": "apk/v1.9.100_141/part_001.bin",
+      "path": "apk/v1.9.101_142/part_001.bin",
       "size": 6291456,
-      "sha256": "dd41dfbfc436301657f200f346c494b995fe09febdf98fef21dc0d486b23d65e"
+      "sha256": "a9390aa4b32abc630c9233c9752783758cb4446fee1435ce5c493e83dd20db69"
     },
     {
-      "path": "apk/v1.9.100_141/part_002.bin",
+      "path": "apk/v1.9.101_142/part_002.bin",
       "size": 6291456,
-      "sha256": "f7bd0da37257e12784d85d4173433693c732add8c91db338275ecd4d5417abf3"
+      "sha256": "6f39198cbf9b89e7277b68812fadf29d261e5690c138f2928f3825d8820bb98d"
     },
     {
-      "path": "apk/v1.9.100_141/part_003.bin",
+      "path": "apk/v1.9.101_142/part_003.bin",
       "size": 6291456,
       "sha256": "3db5997036dac449e5ac0fe0735ad1f052831af9aeb9ab4affb1d695462590bb"
     },
     {
-      "path": "apk/v1.9.100_141/part_004.bin",
+      "path": "apk/v1.9.101_142/part_004.bin",
       "size": 6291456,
-      "sha256": "77a6d3057590d8a7f542d607ea30fe20bca63d774b3529d6142793c08b0cfcb2"
+      "sha256": "6e16d2bb8e0a2b27624eb318ae36b3be1fb2eea9658c26ddb8dd05fff6f57134"
     },
     {
-      "path": "apk/v1.9.100_141/part_005.bin",
+      "path": "apk/v1.9.101_142/part_005.bin",
       "size": 6291456,
-      "sha256": "f937be189200ef908595e822a16c1bd7cc54cc0b3b17ff3d7a3635367561d2f8"
+      "sha256": "b3365a9a605730104cca888da904a3d34fe89e35877534aaa696cb6097cfff28"
     },
     {
-      "path": "apk/v1.9.100_141/part_006.bin",
+      "path": "apk/v1.9.101_142/part_006.bin",
       "size": 6291456,
-      "sha256": "aeacc8d431b2faac592b24c6aa27c6fcd431647e43270316190dcb519e4b1872"
+      "sha256": "ee2201463105f9180ff16a0f75d3cf8a7a8cb3e4f71a6fa774e114a25b3434fe"
     },
     {
-      "path": "apk/v1.9.100_141/part_007.bin",
+      "path": "apk/v1.9.101_142/part_007.bin",
       "size": 6291456,
-      "sha256": "25216a904c333a58ea05f3611c144966b36f870ea84377a93ad20dedec1f1662"
+      "sha256": "bbf5cb51a8ebba762bf2684cb71fe7e82599ef6f0b80897a264e601b74f24c8b"
     },
     {
-      "path": "apk/v1.9.100_141/part_008.bin",
+      "path": "apk/v1.9.101_142/part_008.bin",
       "size": 6291456,
-      "sha256": "7b41eb9624a5fc30a6ef8419a005065667da15fc1ea4ac811b133c2e281059fd"
+      "sha256": "502772ba8ccb15374afbd175fcb008aa9704e5f84338d0cce7fe3c5eda6c8609"
     },
     {
-      "path": "apk/v1.9.100_141/part_009.bin",
+      "path": "apk/v1.9.101_142/part_009.bin",
       "size": 6291456,
-      "sha256": "6a0cf2deba4820ee38e68f04f34addc02a7fd728504dfe6d8bccd6be3faa0437"
+      "sha256": "6a25b5c64def40dc5ed761bc0f111e10b984548bf9e9404d80be7dc7a5d0e525"
     },
     {
-      "path": "apk/v1.9.100_141/part_010.bin",
+      "path": "apk/v1.9.101_142/part_010.bin",
       "size": 6291456,
-      "sha256": "efdadafa7f7478673904d7ede2e91ce0618ae043e8aa2211ce5b198072ccb255"
+      "sha256": "9f8509faddac9dea6aec06fa85c7e56cc51bf6247fc78679732012235df7d0bc"
     },
     {
-      "path": "apk/v1.9.100_141/part_011.bin",
+      "path": "apk/v1.9.101_142/part_011.bin",
       "size": 6291456,
       "sha256": "f36e2ac119870ba85bb720cbc32911d5868d15c39402e162778f65be43e78f10"
     },
     {
-      "path": "apk/v1.9.100_141/part_012.bin",
+      "path": "apk/v1.9.101_142/part_012.bin",
       "size": 6291456,
       "sha256": "e807e8ee56cf24faab1b79a19bc18d2bd1fc22670e3946a0e76f1fcd2a7fae07"
     },
     {
-      "path": "apk/v1.9.100_141/part_013.bin",
+      "path": "apk/v1.9.101_142/part_013.bin",
       "size": 6291456,
       "sha256": "355fc1783a0bdfe98b9e5ffeb9672f3bde9d48157e0d3b0df17321059da6433d"
     },
     {
-      "path": "apk/v1.9.100_141/part_014.bin",
+      "path": "apk/v1.9.101_142/part_014.bin",
       "size": 6291456,
       "sha256": "2e49cf3460c9b8c089edfd1a5525ca5a49a19d9d28f400f568f006e0cc1f21b6"
     },
     {
-      "path": "apk/v1.9.100_141/part_015.bin",
+      "path": "apk/v1.9.101_142/part_015.bin",
       "size": 6291456,
       "sha256": "343aa38f0ed35b304bf78b32257f0d9ea4a0b229a7e2c9ae9aeb6fb2c259877f"
     },
     {
-      "path": "apk/v1.9.100_141/part_016.bin",
+      "path": "apk/v1.9.101_142/part_016.bin",
       "size": 6291456,
       "sha256": "2e66b2c605961a64a57bae90651b533015385ec092e2da514e45c9c4dc7eccde"
     },
     {
-      "path": "apk/v1.9.100_141/part_017.bin",
+      "path": "apk/v1.9.101_142/part_017.bin",
       "size": 5923501,
-      "sha256": "15586e03da43ae0b8d7f7ed202e57e885eae5c76da91bc69707f3fc59aaeebbc"
+      "sha256": "b21d94abed73b7b4cf91323a7b7f3ce0f5877724d5c96d248eea0d82c4609c25"
     }
   ],
-  "updatedAt": "2026-12-13T20:24:29+08:00",
+  "updatedAt": "2026-12-13T21:58:41+08:00",
   "minVersionCode": 0,
   "force": false,
   "changelog": [
-    "新增：打印中心 → 字帖打印 → 「自定义文字」，输入孩子名字等任意文字自动排版",
-    "新增：文字按顺序循环铺满田字格，首行深色示范、下面浅灰描红",
-    "新增：可调一行几格、描红行数、格子样式（田字/米字/回宫/空白），实时预览",
-    "新增：一键打印 / 存 PDF / 存图片，输入内容与格数自动记忆",
+    "新增：自定义字帖文字改为一组一组循环，组与组之间自动加分隔线（如「田煜轩｜田煜轩」）",
+    "优化：分隔线为竖线+上下圆点，首行深色示范、其余浅灰描红，分组更清晰",
+    "说明：文字较长、一行放不下一组时自动连续铺字，不影响长句",
     "说明：从 v1.9.92 及之后版本升级到本版无需卸载，签名一致"
   ]
 }
